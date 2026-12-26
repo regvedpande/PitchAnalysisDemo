@@ -1,4 +1,24 @@
-# Perfect Pitch
+# Perfect Pitch | Sales Coaching Workspace
+
+**Next.js · TypeScript · React**
+
+A dashboard-driven concept for reviewing sales pitches, coaching feedback, transcript timelines and scorecards.
+
+## Start here
+
+Explore the dashboard and pitch detail routes. Scores, transcript and AI-style guidance are mock data rather than live model outputs.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [app](src/app) |
+| Implementation reference | [components](src/components) |
+| Additional reference | [package.json](package.json) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 Perfect Pitch is a public mock SaaS demo for AI-assisted sales pitch coaching. It is built as a polished Next.js App Router product with dashboard-style analytics, populated demo data, and safe client-side interactions so anyone can open the site and experiment immediately.
 
