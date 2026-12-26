@@ -1,8 +1,21 @@
+![Perfect Pitch — SALES COACHING WORKSPACE](docs/portfolio/cover.svg)
+
 # Perfect Pitch | Sales Coaching Workspace
 
-**Next.js · TypeScript · React**
+`Next.js` &nbsp; `TypeScript` &nbsp; `React`
 
 A dashboard-driven concept for reviewing sales pitches, coaching feedback, transcript timelines and scorecards.
+
+[Start here](#start-here) · [Product Overview](#product-overview) · [Demo Flow](#demo-flow) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Interactive demo | What to explore |
+| :--- | :--- |
+| **Pitch library** | Review scorecards |
+| **Transcript timeline** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,15 +23,15 @@ Explore the dashboard and pitch detail routes. Scores, transcript and AI-style g
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [app](src/app) |
-| Implementation reference | [components](src/components) |
-| Additional reference | [package.json](package.json) |
+| Start with | [app](src/app) |
+| Implementation | [components](src/components) |
+| Reference | [package.json](package.json) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 Perfect Pitch is a public mock SaaS demo for AI-assisted sales pitch coaching. It is built as a polished Next.js App Router product with dashboard-style analytics, populated demo data, and safe client-side interactions so anyone can open the site and experiment immediately.
 
@@ -130,3 +143,7 @@ Vercel can build the app with the default install and build commands:
 - The new pitch screen does not request camera access on page load.
 - Recording and upload flows are intentionally simulated for demo safety.
 - The app is meant for product presentation, not production use.
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
