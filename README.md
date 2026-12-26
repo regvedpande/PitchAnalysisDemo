@@ -2,6 +2,8 @@
 
 # Perfect Pitch | Sales Coaching Workspace
 
+[![CI checks](https://github.com/regvedpande/PitchAnalysisDemo/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/PitchAnalysisDemo/actions/workflows/ci-checks.yml)
+
 `Next.js` &nbsp; `TypeScript` &nbsp; `React`
 
 A dashboard-driven concept for reviewing sales pitches, coaching feedback, transcript timelines and scorecards.
